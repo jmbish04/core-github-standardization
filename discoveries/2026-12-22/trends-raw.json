@@ -1,0 +1,438 @@
+{
+  "date": "2026-12-22T08:03:34.494650+00:00",
+  "count": 54,
+  "repos": [
+    {
+      "name": "nexu-io/opengame",
+      "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "url": "https://github.com/nexu-io/opengame",
+      "stars": 7434,
+      "created_at": "2026-11-25T10:35:45+00:00",
+      "category": "language:typescript"
+    },
+    {
+      "name": "mrnote-ai/MRNote",
+      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "stars": 3974,
+      "created_at": "2026-12-02T12:46:30+00:00",
+      "category": "language:typescript"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "description": "LangCore Live2D Studio \u00b7 \u8bed\u6838\u9171\u516c\u76ca\u7ad9 \u00b7 \u5f00\u6e90 WebGL2 \u52a8\u753b\u4e0e\u672c\u5730\u9762\u6355\u5de5\u4f5c\u53f0",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "stars": 3855,
+      "created_at": "2026-12-09T12:17:22+00:00",
+      "category": "language:typescript"
+    },
+    {
+      "name": "future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "url": "https://github.com/future-agi/omega",
+      "stars": 2693,
+      "created_at": "2026-12-10T07:24:56+00:00",
+      "category": "language:typescript"
+    },
+    {
+      "name": "anomalyco/tear",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "url": "https://github.com/anomalyco/tear",
+      "stars": 2191,
+      "created_at": "2026-12-10T17:27:35+00:00",
+      "category": "language:typescript"
+    },
+    {
+      "name": "nexu-io/opentv",
+      "description": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, \u7ea2\u679c & TikTok.",
+      "url": "https://github.com/nexu-io/opentv",
+      "stars": 2075,
+      "created_at": "2026-12-14T16:35:31+00:00",
+      "category": "language:typescript"
+    },
+    {
+      "name": "BilibiliSponsorBlock/plugin",
+      "description": "\u6211\u5c06\u5982\u95ea\u7535\u822c\u7a7a\u964d\uff01",
+      "url": "https://github.com/BilibiliSponsorBlock/plugin",
+      "stars": 1971,
+      "created_at": "2026-12-05T08:21:46+00:00",
+      "category": "language:typescript"
+    },
+    {
+      "name": "linjiejim/ohmwork",
+      "description": "\u4ea4\u4e92\u5f0f\u7535\u5b50\u7535\u8def\u5b66\u5802\uff1a\u7528\u53ef\u4ee5\u52a8\u624b\u62e8\u5f04\u7684\u4eff\u771f\u5b66\u7535\u8def",
+      "url": "https://github.com/linjiejim/ohmwork",
+      "stars": 1771,
+      "created_at": "2026-11-24T05:08:10+00:00",
+      "category": "language:typescript"
+    },
+    {
+      "name": "Sudhendra/pretrain-index",
+      "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "stars": 1695,
+      "created_at": "2026-12-19T21:14:14+00:00",
+      "category": "language:typescript"
+    },
+    {
+      "name": "cloudspannerecosystem/spannercg",
+      "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
+      "url": "https://github.com/cloudspannerecosystem/spannercg",
+      "stars": 1595,
+      "created_at": "2026-11-30T18:29:29+00:00",
+      "category": "language:typescript"
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "stars": 39097,
+      "created_at": "2026-12-15T00:03:35+00:00",
+      "category": "language:python"
+    },
+    {
+      "name": "gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "stars": 11262,
+      "created_at": "2026-11-26T17:53:07+00:00",
+      "category": "language:python"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "stars": 8365,
+      "created_at": "2026-12-10T16:25:28+00:00",
+      "category": "language:python"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "stars": 7574,
+      "created_at": "2026-12-11T04:21:45+00:00",
+      "category": "language:python"
+    },
+    {
+      "name": "baidu/Unlimited-SVG",
+      "description": "Unlimited SVG Works: Trace On \u2014 Projection of Visual Worlds into SVG-Anything",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "stars": 5950,
+      "created_at": "2026-11-25T03:33:15+00:00",
+      "category": "language:python"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "stars": 4779,
+      "created_at": "2026-12-08T10:52:45+00:00",
+      "category": "language:python"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "stars": 4139,
+      "created_at": "2026-12-09T22:03:13+00:00",
+      "category": "language:python"
+    },
+    {
+      "name": "anshpay/simbox",
+      "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
+      "url": "https://github.com/anshpay/simbox",
+      "stars": 3743,
+      "created_at": "2026-12-08T11:49:20+00:00",
+      "category": "language:python"
+    },
+    {
+      "name": "Covex-Code/covex-neuron",
+      "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "stars": 3451,
+      "created_at": "2026-12-05T14:06:06+00:00",
+      "category": "language:python"
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "stars": 3338,
+      "created_at": "2026-12-10T15:21:20+00:00",
+      "category": "language:python"
+    },
+    {
+      "name": "livrospoderosospro-prog/coregold-usdt-vcc-daily-spending-apple-pay-google-pay-cafe-shopping-guide",
+      "description": "\u6570\u5b57\u94b1\u5305\u3001\u5496\u5561\u996e\u54c1\u3001\u9910\u996e\u7f8e\u98df\u3001\u8d85\u5e02\u8d2d\u7269\u4e00\u5361\u641e\u5b9a\u2014\u2014\u7ed3\u5408 CoreGold \u65e5\u5e38\u6d88\u8d39\u4e3b\u9898\u6d77\u62a5\uff0c\u804a\u804a\u600e\u4e48\u628a USDT \u53d8\u6210\u652f\u6301 Apple Pay \u4e0e Google Pay \u7684\u7f8e\u533a\u865a\u62df\u5361\uff0c\u8f7b\u677e\u6253\u901a\u65e5\u5e38\u7ebf\u4e0a\u7ebf\u4e0b\u6d88\u8d39\u573a\u666f\u3002",
+      "url": "https://github.com/livrospoderosospro-prog/coregold-usdt-vcc-daily-spending-apple-pay-google-pay-cafe-shopping-guide",
+      "stars": 95,
+      "created_at": "2026-12-01T06:26:14+00:00",
+      "category": "topic:google-apps-script"
+    },
+    {
+      "name": "Duncansport/family-hub",
+      "description": "A calm, touch-friendly family dashboard for your TV or tablet: Google Calendar, kids' chores with a points game, and a shared shopping list. Free, and runs in your own Google account.",
+      "url": "https://github.com/Duncansport/family-hub",
+      "stars": 69,
+      "created_at": "2026-11-27T15:44:57+00:00",
+      "category": "topic:google-apps-script"
+    },
+    {
+      "name": "zachlim/expenseit",
+      "description": "Turn your Gmail receipts into an automatic expense tracker. Scans invoices in any currency, categorises them in Google Sheets, and adds a spending dashboard. Free, runs in your own Google account.",
+      "url": "https://github.com/zachlim/expenseit",
+      "stars": 5,
+      "created_at": "2026-12-03T06:17:43+00:00",
+      "category": "topic:google-apps-script"
+    },
+    {
+      "name": "BauHeng/VNUK-Calendar-Sync",
+      "description": "Google Apps Script that syncs the VNUK student timetable to Google Calendar every 6 hours, with portal double-checks and Gemini-cleaned class details.",
+      "url": "https://github.com/BauHeng/VNUK-Calendar-Sync",
+      "stars": 3,
+      "created_at": "2026-12-04T16:05:17+00:00",
+      "category": "topic:google-apps-script"
+    },
+    {
+      "name": "kseniyabaranava/ring-data-sync",
+      "description": "Sync your Oura Ring data to Google Sheets. Track sleep, activity, readiness, stress, heart rate and long-term trends in your own spreadsheet.",
+      "url": "https://github.com/kseniyabaranava/ring-data-sync",
+      "stars": 2,
+      "created_at": "2026-12-01T13:04:35+00:00",
+      "category": "topic:google-apps-script"
+    },
+    {
+      "name": "asher-wertheim/Ka-Ching",
+      "description": "A household-expense app for two people, in English and Hebrew. Showcase with a walkthrough video, screenshots and a live demo. The source code is private.",
+      "url": "https://github.com/asher-wertheim/Ka-Ching",
+      "stars": 1,
+      "created_at": "2026-12-02T12:47:47+00:00",
+      "category": "topic:google-apps-script"
+    },
+    {
+      "name": "hamcurry/agy-family-hub",
+      "description": "AGY \u5bb6\u5ead\u7528\u91cf\u9762\u677f \u00b7 Antigravity \u539f\u751f\u63d2\u4ef6\uff1a\u514d\u670d\u52a1\u5668\uff0c\u4e00\u884c\u914d\u5bf9\u7801\u5373\u53ef\u76d1\u63a7\u5bb6\u5ead\u7ec4\u6210\u5458\u7684 Google One AI \u5171\u4eab\u989d\u5ea6",
+      "url": "https://github.com/hamcurry/agy-family-hub",
+      "stars": 1,
+      "created_at": "2026-12-13T08:14:09+00:00",
+      "category": "topic:google-apps-script"
+    },
+    {
+      "name": "kuroflowlab/n8n-google-sheets-bridge-no-oauth",
+      "description": "Zero-cost local n8n v2 to Google Sheets webhook bridge via Google Apps Script. No Google Cloud OAuth setup or 7-day token expiration.",
+      "url": "https://github.com/kuroflowlab/n8n-google-sheets-bridge-no-oauth",
+      "stars": 1,
+      "created_at": "2026-12-16T09:54:11+00:00",
+      "category": "topic:google-apps-script"
+    },
+    {
+      "name": "Vvanunagesh09/gmail-to-supabase-automation",
+      "description": "Imports Excel attachments from Gmail into Supabase automatically, skips duplicate files, and tracks import times. Verified with 1,216 rows imported in 55.5 seconds.",
+      "url": "https://github.com/Vvanunagesh09/gmail-to-supabase-automation",
+      "stars": 1,
+      "created_at": "2026-12-07T18:59:15+00:00",
+      "category": "topic:google-apps-script"
+    },
+    {
+      "name": "Juanpa01845/patient-registration-automator",
+      "description": "Google Apps Script automation that reads radiologists' emails in Gmail, extracts patient data and logs it into Google Sheets. Handles typos, unordered fields, mixed date formats and duplicates.",
+      "url": "https://github.com/Juanpa01845/patient-registration-automator",
+      "stars": 1,
+      "created_at": "2026-12-09T06:46:26+00:00",
+      "category": "topic:google-apps-script"
+    },
+    {
+      "name": "ankurmans/caldrin-search-oss",
+      "description": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
+      "url": "https://github.com/ankurmans/caldrin-search-oss",
+      "stars": 941,
+      "created_at": "2026-11-25T06:18:10+00:00",
+      "category": "topic:cloudflare-workers"
+    },
+    {
+      "name": "A7s-AI/a7s-builder",
+      "description": "Wish-driven coding for production-grade products \u2014 Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+      "url": "https://github.com/A7s-AI/a7s-builder",
+      "stars": 793,
+      "created_at": "2026-12-14T15:33:41+00:00",
+      "category": "topic:cloudflare-workers"
+    },
+    {
+      "name": "CMToolbox/WARP.yaml",
+      "description": "\u628a Cloudflare WARP \u53d8\u6210\u53ef\u76f4\u63a5\u5bfc\u5165 mihomo / Clash Meta \u4e0e\u5c0f\u706b\u7bad\u7684\u8ba2\u9605\u94fe\u63a5\uff1a\u5355\u6587\u4ef6 Worker \u540e\u7aef + \u7ba1\u7406\u9762\u677f\uff0c\u652f\u6301 AmneziaWG\u3001MASQUE(H2/H3) \u4e0e VPN Gate \u4f4f\u5b85\u843d\u5730\u8282\u70b9\uff0c\u4e00\u952e\u90e8\u7f72\u5230 Cloudflare Workers\u3002",
+      "url": "https://github.com/CMToolbox/WARP.yaml",
+      "stars": 659,
+      "created_at": "2026-12-11T08:06:16+00:00",
+      "category": "topic:cloudflare-workers"
+    },
+    {
+      "name": "Web-lake/clo-enterprise-2026",
+      "description": "Clo Enterprise 2026 is an enterprise document management suite for Windows. Supports audit trails, role-based permissions and PDF export.",
+      "url": "https://github.com/Web-lake/clo-enterprise-2026",
+      "stars": 415,
+      "created_at": "2026-12-15T22:16:56+00:00",
+      "category": "topic:cloudflare-workers"
+    },
+    {
+      "name": "Halibu02/clo-standalone-2026",
+      "description": "Runs cloaked virtualized workspaces with isolated process and network containers in the Windows desktop app Clo Standalone 2026.",
+      "url": "https://github.com/Halibu02/clo-standalone-2026",
+      "stars": 394,
+      "created_at": "2026-12-15T22:47:42+00:00",
+      "category": "topic:cloudflare-workers"
+    },
+    {
+      "name": "jasonc00person/fewchat",
+      "description": "Open-source, self-hosted Instagram DM automation: comment-to-DM and story automations, a visual flow builder, inbox and metrics. A Manychat alternative you run on your own Cloudflare account.",
+      "url": "https://github.com/jasonc00person/fewchat",
+      "stars": 387,
+      "created_at": "2026-11-24T17:07:17+00:00",
+      "category": "topic:cloudflare-workers"
+    },
+    {
+      "name": "egeozin/open-scenes",
+      "description": "One image. Alive forever. Turn a single image into a calibrated, physically simulated, relightable 60 fps WebGPU world.",
+      "url": "https://github.com/egeozin/open-scenes",
+      "stars": 276,
+      "created_at": "2026-12-07T19:06:49+00:00",
+      "category": "topic:cloudflare-workers"
+    },
+    {
+      "name": "shizaishiwo323/scroll-remote",
+      "description": "Scroll-driven web presentation with a phone remote: the projector shows only the 16:9 stage and follows in real time; expiring screen links. Cloudflare Workers + Durable Objects + three.js. \u624b\u673a\u9065\u63a7\u7684\u6eda\u52a8\u5f0f\u6f14\u793a",
+      "url": "https://github.com/shizaishiwo323/scroll-remote",
+      "stars": 271,
+      "created_at": "2026-11-26T18:35:35+00:00",
+      "category": "topic:cloudflare-workers"
+    },
+    {
+      "name": "renruyi/edge-search",
+      "description": "Full-text search for Cloudflare Workers, Node.js, and Browsers \u2014 1k to 100M+ docs on R2, D1, and Zero-Worker CDN with zero always-on servers.",
+      "url": "https://github.com/renruyi/edge-search",
+      "stars": 201,
+      "created_at": "2026-12-03T02:53:40+00:00",
+      "category": "topic:cloudflare-workers"
+    },
+    {
+      "name": "cloudflare/artifacts-sdk",
+      "description": "TypeScript, Effect, and React SDK for Cloudflare Artifacts",
+      "url": "https://github.com/cloudflare/artifacts-sdk",
+      "stars": 10,
+      "created_at": "2026-12-16T21:53:35+00:00",
+      "category": "org_watch"
+    },
+    {
+      "name": "cloudflare/quic-go",
+      "description": "A production-ready QUIC implementation in pure Go",
+      "url": "https://github.com/cloudflare/quic-go",
+      "stars": 1,
+      "created_at": "2026-12-01T20:02:53+00:00",
+      "category": "org_watch"
+    },
+    {
+      "name": "openai/jillclimb",
+      "description": "Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.",
+      "url": "https://github.com/openai/jillclimb",
+      "stars": 636,
+      "created_at": "2026-12-16T23:25:31+00:00",
+      "category": "org_watch"
+    },
+    {
+      "name": "openai/traces.gl",
+      "description": "No description",
+      "url": "https://github.com/openai/traces.gl",
+      "stars": 1,
+      "created_at": "2026-12-09T18:34:37+00:00",
+      "category": "org_watch"
+    },
+    {
+      "name": "openai/textgrain",
+      "description": "Python reference implementation of \"textGrain: Entropy-Calibrated Watermarking for Language Model Text.\"",
+      "url": "https://github.com/openai/textgrain",
+      "stars": 56,
+      "created_at": "2026-12-07T21:49:46+00:00",
+      "category": "org_watch"
+    },
+    {
+      "name": "openai/mcpfs",
+      "description": "MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "stars": 4178,
+      "created_at": "2026-12-01T22:52:12+00:00",
+      "category": "org_watch"
+    },
+    {
+      "name": "langchain-ai/ai-teammate",
+      "description": "A LangSmith Managed Agent template for Slack.",
+      "url": "https://github.com/langchain-ai/ai-teammate",
+      "stars": 0,
+      "created_at": "2026-12-22T01:49:42+00:00",
+      "category": "org_watch"
+    },
+    {
+      "name": "langchain-ai/ai-safety",
+      "description": "Code accompanying LangChain's AI safety research reports.",
+      "url": "https://github.com/langchain-ai/ai-safety",
+      "stars": 0,
+      "created_at": "2026-12-22T01:29:59+00:00",
+      "category": "org_watch"
+    },
+    {
+      "name": "langchain-ai/robin-mda-template",
+      "description": "Robin as a Managed Agents template, installed from open-swe.",
+      "url": "https://github.com/langchain-ai/robin-mda-template",
+      "stars": 0,
+      "created_at": "2026-12-17T21:06:55+00:00",
+      "category": "org_watch"
+    },
+    {
+      "name": "langchain-ai/snowflake-langsmith-installation",
+      "description": "Installer and demo for querying live LangSmith traces from Snowflake.",
+      "url": "https://github.com/langchain-ai/snowflake-langsmith-installation",
+      "stars": 0,
+      "created_at": "2026-12-14T00:52:25+00:00",
+      "category": "org_watch"
+    },
+    {
+      "name": "langchain-ai/langchain-mxc",
+      "description": "Microsoft Execution Containers (MXC) sandbox integration for Deep Agents",
+      "url": "https://github.com/langchain-ai/langchain-mxc",
+      "stars": 0,
+      "created_at": "2026-12-08T19:25:06+00:00",
+      "category": "org_watch"
+    },
+    {
+      "name": "langchain-ai/langsmith-harbor-plugin",
+      "description": "LangSmith plugin for Harbor",
+      "url": "https://github.com/langchain-ai/langsmith-harbor-plugin",
+      "stars": 0,
+      "created_at": "2026-12-07T22:56:06+00:00",
+      "category": "org_watch"
+    },
+    {
+      "name": "langchain-ai/cladefs",
+      "description": "Fork of semistrict/cladefs",
+      "url": "https://github.com/langchain-ai/cladefs",
+      "stars": 0,
+      "created_at": "2026-12-03T19:22:52+00:00",
+      "category": "org_watch"
+    },
+    {
+      "name": "langchain-ai/lca-evals",
+      "description": "LangChain Academy Course on Evals",
+      "url": "https://github.com/langchain-ai/lca-evals",
+      "stars": 10,
+      "created_at": "2026-12-01T23:18:33+00:00",
+      "category": "org_watch"
+    },
+    {
+      "name": "langchain-ai/langsmith-devin-plugins",
+      "description": "LangSmith plugins for Devin",
+      "url": "https://github.com/langchain-ai/langsmith-devin-plugins",
+      "stars": 0,
+      "created_at": "2026-11-30T23:06:49+00:00",
+      "category": "org_watch"
+    }
+  ]
+}
